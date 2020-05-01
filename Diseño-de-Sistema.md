@@ -26,6 +26,11 @@ Lo que pretende este sistema es presentar mapas que representen el resultado de 
 
 ### Objetivos <a name="obj"></a>
 
+* Explorar diferentes formas de visualizar los resultados de las elecciones para futuros mapas
+* Aprender ha utilizar OpenLayers
+* Realizar servicios de WebMapping desde Python
+* Utilizar PostGis para modificar los datos base
+
 ### Asunciones <a name="asun"></a>
 
 ### Limitaciones <a name="lim"></a>
