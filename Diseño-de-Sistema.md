@@ -52,3 +52,8 @@ Lo que pretende este sistema es presentar mapas que representen el resultado de 
 
 
 ### Propuesta <a name="prop"></a>
+
+#### Diagrama Entidad Relacion
+
+![image](https://user-images.githubusercontent.com/14005013/80815671-54f0be80-8b8b-11ea-85f9-388ef95bd5ec.png)
+
