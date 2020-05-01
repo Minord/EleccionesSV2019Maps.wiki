@@ -15,7 +15,7 @@
     * Diagrama Entidad Relación
     * Map Api
     * Estructura
-10. [Fuentes y Bibliográfica](#source)
+10. [Fuentes y Bibliográfia](#source)
 
 ### Definiciones y Acronimos <a name="def"></a>
 
@@ -70,6 +70,6 @@ Lo que pretende este sistema es presentar mapas que representen el resultado de 
 
 
 
-### Fuentes y Bibliográfica <a name="source"></a>
+### Fuentes y Bibliográfia <a name="source"></a>
 
 * Pagina TSE seccion [Elecciones 2019](https://www.tse.gob.sv/elecci%C3%B3n-2019/inicio).
