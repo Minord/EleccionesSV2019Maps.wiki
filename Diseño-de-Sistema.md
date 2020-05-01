@@ -42,13 +42,25 @@ Lo que pretende este sistema es presentar mapas que representen el resultado de 
 
 * El sistema no es para producción.
 * El geocoding de los centros de votación es exacto.
-* 
 
 ### Limitaciones <a name="lim"></a>
  
+* Los centros no estan georeferenciados en la información original.
+
 ### Fuera de Alcance <a name="out"></a>
 
+* No se mostraran mapas detallados de calles, zonas verdes, lugares, etc.
+
 ### Casos de Uso <a name="casos"></a>
+
+* Vista de mapa solido por mayoria, por departamento y municipio.
+* Vista de mapa solido por población como alpha, por departamento y municipio.
+* Vista de mapa por partido y coalisio por población como alpha, por municipios solo.
+* Vista de mapa por departamento, por mayoría, ponderado por población.
+* En los mapas de país por municipio agregar una herramienta para generar estadísticas en base a un polígono. 
+* Mapas experimental departamentos y municipios escalados por población.
+* Mapas experimental departamentos y municipios convertidos a círculos escalados por población conservando su posición.
+* Otros Mapas experimentales
 
 ### Tecnologías <a name="tec"></a>
 
