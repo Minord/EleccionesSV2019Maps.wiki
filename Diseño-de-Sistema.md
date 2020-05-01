@@ -18,7 +18,7 @@
 
 ### Definiciones y Acronimos <a name="def"></a>
 
-* GIS: Sistemas de Información Geográfica. 
+* SIG o GIS: Sistemas de Información Geográfica. 
 
 ### Resumen <a name="resu"></a>
 
