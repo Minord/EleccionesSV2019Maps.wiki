@@ -1,1 +1,49 @@
-Welcome to the EleccionesSV2019Maps wiki!
+# Diseño de Sistema General Mapa Web Elecciones 2019 El Salvador 
+
+
+### Indice de Contenido
+1. [Definiciones y Acronimos](#def)
+2. [Resumen](#resu)
+3. [Objetivos](#obj)
+4. [Asunciones](#asun)
+5. [Limitaciones](#lim)
+6. [Fuera de Alcance](#out)
+7. [Casos de Uso](#casos)
+8. [Tecnologías](#tec)
+9. [Propuesta](#prop)
+    * Datos Utilizados
+    * Diagrama Entidad Relación
+    * Map Api
+    * Estructura
+
+### Definiciones y Acronimos <a name="def"></a>
+
+* GIS: Sistemas de Información Geográfica. 
+
+### Resumen <a name="resu"></a>
+
+Lo que pretende este sistema es presentar mapas que representen el resultado de las elecciones de diferentes formas por ejemplo Solido Por Mayoria, Coloreado ponderado por poblacion, Municipio o Departamento escalado por población, Coloreado Bicromatico, Mapa detallado por departamento. Poder generar una estadística seleccionando un área geográfica determina por un polígono.
+
+### Objetivos <a name="obj"></a>
+
+### Asunciones <a name="asun"></a>
+
+### Limitaciones <a name="lim"></a>
+ 
+### Fuera de Alcance <a name="out"></a>
+
+### Casos de Uso <a name="casos"></a>
+
+### Tecnologías <a name="tec"></a>
+
+* **Python :** Lenguaje de Propósito General.
+* **OpenLayers :** Librería Web Para Web Mapping.
+* **HTML, CSS, JS:** Tecnologias Web basicas
+* **Flask :** Mini Framework Web para python.
+* **Postgres :** Base de Datos Relacional.
+* **PostGis :** Base de Datos Espacial.
+
+**Otros programas:** Excel, QGis, VSC, Git.
+
+
+### Propuesta <a name="prop"></a>
