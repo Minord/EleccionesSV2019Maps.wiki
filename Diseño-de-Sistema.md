@@ -15,14 +15,21 @@
     * Diagrama Entidad Relación
     * Map Api
     * Estructura
+10. [Fuentes y Bibliográfica](#source)
 
 ### Definiciones y Acronimos <a name="def"></a>
 
 * SIG o GIS: Sistemas de Información Geográfica. 
+* Geocode: El proceso obtener en función de una dirección en texto un punto georeferenciado.
 
 ### Resumen <a name="resu"></a>
 
 Lo que pretende este sistema es presentar mapas que representen el resultado de las elecciones de diferentes formas por ejemplo Solido Por Mayoria, Coloreado ponderado por poblacion, Municipio o Departamento escalado por población, Coloreado Bicromatico, Mapa detallado por departamento. Poder generar una estadística seleccionando un área geográfica determina por un polígono.
+
+#### Actores:
+* **Gobierno:** Fuente de datos.
+* **Periodistas:** Cliente
+* **Votantes:** Cliente
 
 ### Objetivos <a name="obj"></a>
 
@@ -32,6 +39,10 @@ Lo que pretende este sistema es presentar mapas que representen el resultado de 
 * Utilizar PostGis para modificar los datos base
 
 ### Asunciones <a name="asun"></a>
+
+* El sistema no es para producción.
+* El geocoding de los centros de votación es exacto.
+* 
 
 ### Limitaciones <a name="lim"></a>
  
@@ -46,9 +57,9 @@ Lo que pretende este sistema es presentar mapas que representen el resultado de 
 * **HTML, CSS, JS:** Tecnologias Web basicas
 * **Flask :** Mini Framework Web para python.
 * **Postgres :** Base de Datos Relacional.
-* **PostGis :** Base de Datos Espacial.
+* **PostGis :** Extensión para Base de Datos Espacial.
 
-**Otros programas:** Excel, QGis, VSC, Git.
+**Otros programas:** Excel, QGis, VSC, Git, drawio.
 
 
 ### Propuesta <a name="prop"></a>
@@ -57,3 +68,8 @@ Lo que pretende este sistema es presentar mapas que representen el resultado de 
 
 ![image](https://user-images.githubusercontent.com/14005013/80815671-54f0be80-8b8b-11ea-85f9-388ef95bd5ec.png)
 
+
+
+### Fuentes y Bibliográfica <a name="source"></a>
+
+* Pagina TSE seccion [Elecciones 2019](https://www.tse.gob.sv/elecci%C3%B3n-2019/inicio).
