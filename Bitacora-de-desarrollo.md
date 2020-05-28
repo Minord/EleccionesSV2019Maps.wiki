@@ -10,3 +10,4 @@ Tambien se ha optado por contruir las geojson directamente en la base de datos c
 ### Problemas:
 
 Un punto importante es que los vectores extraidos de el CRN con los departamentos, municipios y cantones tienen una definicion inesesaria que hace lento el descargarlos y renderizarlo en OpenLayers.
+Se propone como solucion el hacer que se simplifiquen los vectores antes de ser enviasdos. El problema es que se nesesitarian de metodos especiales para poder mantener topograficamente correctos los limites. v.generalize de GRASS puede hacer esto mismo. Tambien ST_Simplify() con TopoGeom puede hacer esto pero no se trata como elementos si no como un todo. Tanto tambien hay que mantener alineados las capas de cantones, municipios y departamentos. Esto parece ser tecnicamente dificil de lograr en vuelo, pero de no haber una mejor opcion de bajara la definicion de los vectores manualmente.
