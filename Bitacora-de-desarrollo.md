@@ -5,7 +5,7 @@ En este punto se ha podido unir la mayoria de partes de las que se compondra el 
 
 Se ha adoptado la libreria de snaql que es bastante basica que es un archivo sql tipo template para almacenar las **queries** que se hagan a la base de datos que resulten muy grandes, complejas o dinamicas. Para que quede mejor documentado y mas comprensible en un archivo SQL dedicado.
 
-Tambien se ha optado por contruir las geojson directamente en la base de datos con las funcionalidades json que postgreSQL posee que hacen bastante sensillo poder hacer eso.
+Tambien se ha optado por contruir las geojson directamente en la base de datos con las [funcionalidades json](https://www.postgresql.org/docs/9.3/functions-json.html) que postgreSQL posee que hacen bastante sensillo poder hacer eso.
 
 ### Problemas:
 
