@@ -67,10 +67,10 @@ Se definirán varias frontera de **OpenLayer Zoom** de los cuales va a depender 
 **Enfocado Departamento**: Este es el nivel minino para este mapa de pais donde se ocupe la mayoria de la altura en un municipio en concreto.
 
 * Se mostrara el nombre de los municipios
-
 * Se mostrara levemente los relieves de cantones.
 * Hover sobre municipio y un sub-hover sobre cantones que muestre el nombre del canton.
 * Se mostrara nombre departamento.
+* Se mostraran el nombre de cuidades pequelas en puntos
 
 ![image](https://user-images.githubusercontent.com/14005013/84208657-78076b80-aa71-11ea-8e85-7525933cf280.png)
 
